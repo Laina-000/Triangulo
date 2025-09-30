@@ -1,0 +1,133 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Corpo */
+  body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #111;
+    line-height: 1.6;
+  }
+  
+  /* Cabeçalho */
+  header {
+    background: #2f7fff;
+    color: rgb(255, 255, 255);
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+  }
+  header p {
+    font-size: 1.1rem;
+    opacity: 0.85;
+  }
+  
+  /* Menu principal */
+  main.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 2rem;
+  }
+  .card {
+    background: rgb(255, 255, 255);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0, 47, 255, 0.15);
+    text-decoration: none;
+    color: #00bbff;
+    font-weight: bold;
+    min-width: 220px;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+  .card:hover {
+    background: #90e9ff;
+    transform: scale(1.05);
+  }
+  
+  /* Rodapé */
+  footer {
+    background: #4c91ff;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 2rem;
+  }
+  footer h3 {
+    margin-bottom: 1rem;
+  }
+  footer form {
+    margin: 1rem auto;
+    max-width: 400px;
+  }
+  footer textarea {
+    width: 100%;
+    padding: 0.6rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    resize: none;
+  }
+  footer button {
+    margin-top: 0.6rem;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #000000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  footer button:hover {
+    background: #00ccff;
+  }
+  #status {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    font-weight: bold;
+  }
+ 
+  .card {
+    background: url("imagens/fundo-botao.png") repeat;
+    background-size: 80px; /* ajusta o tamanho dos triângulos */
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #111; /* mantém texto visível */
+    font-weight: bold;
+    min-width: 220px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0, 47, 255, 0.15);
+  }
+  
+  .card:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+  }
+  
+  footer button {
+    background: url("imagens/fundo-botao.png") repeat;
+    background-size: 60px;
+    border: none;
+    border-radius: 6px;
+    color: #111;
+    font-weight: bold;
+    padding: 0.6rem 1.2rem;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+  
+  footer button:hover {
+    transform: scale(1.1);
+  }
+  

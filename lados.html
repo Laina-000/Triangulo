@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Classificação por Lados</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #111;
+    }
+
+    header {
+      background-color: #1a237e;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #bbdefb;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    h1 {
+      margin-top: 1rem;
+      color: #fff;
+    }
+
+    h2 {
+      color: #0d47a1;
+      margin-top: 1rem;
+      text-align: center;
+    }
+
+    p {
+      text-align: center;
+      font-size: 1rem;
+      margin: 10px 20px 20px 20px;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      max-width: 300px;
+      margin: auto;
+      padding: 15px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .triangulo-svg {
+      display: block;
+      width: 120px;
+      height: auto;
+      margin: 0 auto;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      margin-top: 20px;
+      background: #1a237e;
+    }
+
+    footer a {
+      color: #bbdefb;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Classificação por Lados</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="angulos.html">Ângulos</a>
+      <a href="formulas.html">Fórmulas</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Equilátero</h2>
+      <p>Todos os lados iguais.</p>
+      <svg viewBox="0 0 200 160" class="triangulo-svg">
+        <polygon points="100,12 18,148 182,148" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2"/>
+      </svg>
+    </section>
+
+    <section class="card">
+      <h2>Isósceles</h2>
+      <p>Dois lados iguais.</p>
+      <svg viewBox="0 0 200 160" class="triangulo-svg">
+        <polygon points="100,16 36,144 164,144" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+      </svg>
+    </section>
+
+    <section class="card">
+      <h2>Escaleno</h2>
+      <p>Todos os lados diferentes.</p>
+      <svg viewBox="0 0 200 160" class="triangulo-svg">
+        <polygon points="30,140 170,90 140,20" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+      </svg>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="index.html">Voltar ao Início</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enciclopédia dos Triângulos</title>
+  <link rel="stylesheet" href="css/style-index.css">
+</head>
+<body>
+  <header>
+    <h1>Enciclopédia dos Triângulos</h1>
+    <p>Escolha uma classificação para estudar:</p>
+  </header>
+
+  <main class="menu">
+    <a href="lados.html" class="card">Classificação por Lados</a>
+    <a href="angulos.html" class="card">Classificação por Ângulos</a>
+    <a href="formulas.html" class="card">Fórmulas Básicas</a>
+  </main>
+
+  <footer>
+    <h3>Deixe seu Feedback</h3>
+    <form id="feedbackForm">
+      <label for="feedback">Sua opinião:</label><br>
+      <textarea id="feedback" name="feedback" rows="4" placeholder="Escreva aqui..."></textarea><br>
+      <button type="submit">Enviar</button>
+    </form>
+    <p id="status"></p>
+    <p>&copy; 2025 Enciclopédia dos Triângulos</p>
+  </footer>
+
+  <script>
+    const form = document.getElementById("feedbackForm");
+    const status = document.getElementById("status");
+
+    form.addEventListener("submit", e => {
+      e.preventDefault();
+      const text = document.getElementById("feedback").value.trim();
+      if (text) {
+        status.textContent = "Obrigado pelo feedback!";
+        status.style.color = "green";
+        form.reset();
+      } else {
+        status.textContent = "Por favor escreva algo antes de enviar.";
+        status.style.color = "red";
+      }
+    });
+  </script>
+</body>
+</html>
